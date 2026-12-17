@@ -1,5 +1,36 @@
 # Changelog
 
+## [0.39.0](https://github.com/runkids/skillshare/compare/v0.38.6...v0.39.0) (2026-12-17)
+
+
+### New Features
+
+* **release:** install shell completions with the Homebrew formula ([#1345](https://github.com/runkids/skillshare/issues/1345)) ([1530941](https://github.com/runkids/skillshare/commit/1530941aede6b7f70bad758be258c44f60f20f5a))
+* **ui:** show Pi's tool exposure on the MCP list ([#1356](https://github.com/runkids/skillshare/issues/1356)) ([75b151f](https://github.com/runkids/skillshare/commit/75b151f446f3cc3f66a8e182e22b9e67811110d0)), refs [#1333](https://github.com/runkids/skillshare/issues/1333)
+
+
+### Bug Fixes
+
+* **audit:** check the publisher before a skill is kept ([#1360](https://github.com/runkids/skillshare/issues/1360)) ([00d8858](https://github.com/runkids/skillshare/commit/00d8858e83291b2f3d3fdd25d86bb540dc9a07bb)), refs [#1330](https://github.com/runkids/skillshare/issues/1330)
+* **audit:** downgrade fenced Rust root fields to HIGH ([#1327](https://github.com/runkids/skillshare/issues/1327)) ([4ffc588](https://github.com/runkids/skillshare/commit/4ffc5885966fb276945c04ea8919bbd8f8e87ef6)), refs [#1326](https://github.com/runkids/skillshare/issues/1326)
+* **audit:** stop reporting prose and data fields as findings ([#1354](https://github.com/runkids/skillshare/issues/1354)) ([ca841c5](https://github.com/runkids/skillshare/commit/ca841c5ec19d925fd9d2b280bf1dbbfeb0995ec1)), refs [#1320](https://github.com/runkids/skillshare/issues/1320) [#1330](https://github.com/runkids/skillshare/issues/1330)
+* **config:** expand ~ in project source and target paths ([#1325](https://github.com/runkids/skillshare/issues/1325)) ([41be242](https://github.com/runkids/skillshare/commit/41be242745a2a1005016de427991a5e517f3ea0d)), refs [#1324](https://github.com/runkids/skillshare/issues/1324)
+* **hooks:** clarify interrupt matchers and warn before dropping filters ([#1348](https://github.com/runkids/skillshare/issues/1348)) ([29ac659](https://github.com/runkids/skillshare/commit/29ac6592bc94190b01c0cd1d090f4c382db85c0b))
+* **hooks:** know Claude Code's Interrupt event ([#1331](https://github.com/runkids/skillshare/issues/1331)) ([fb8c109](https://github.com/runkids/skillshare/commit/fb8c1095b6191d3d5219347cce8d6ec1ed7856a4))
+* **hub:** strip description key case-insensitively in readSkillDescription ([#1363](https://github.com/runkids/skillshare/issues/1363)) ([7f1b954](https://github.com/runkids/skillshare/commit/7f1b954094d6d4cc447916c68f876076eab10981))
+* **install:** keep Git progress out of error messages ([#1342](https://github.com/runkids/skillshare/issues/1342)) ([c2e56a9](https://github.com/runkids/skillshare/commit/c2e56a9c3c3b77b6eed38bb657db0409acedfb30))
+* **listing:** compare with the window current models run with ([#1367](https://github.com/runkids/skillshare/issues/1367)) ([af41742](https://github.com/runkids/skillshare/commit/af41742ec9cbcae2645daa439f2faaa3491c0ec0))
+* **oplog:** skip malformed JSONL lines in Read instead of hanging ([#1362](https://github.com/runkids/skillshare/issues/1362)) ([a598594](https://github.com/runkids/skillshare/commit/a5985945ad6f346c96f59ce7acfe0ba02e8c67ab))
+* **sync:** keep links stable through target junctions ([#1352](https://github.com/runkids/skillshare/issues/1352)) ([286886a](https://github.com/runkids/skillshare/commit/286886a499f1053ba2c37812a36fb0fde1b63243)), refs [#893](https://github.com/runkids/skillshare/issues/893)
+* **sync:** keep relative links when a merge target is symlinked deeper ([#1351](https://github.com/runkids/skillshare/issues/1351)) ([a625f5d](https://github.com/runkids/skillshare/commit/a625f5d05170546e662972de9e3ccbed8cf0bf22)), refs [#893](https://github.com/runkids/skillshare/issues/893)
+* **sync:** read relative links from the target's real folder ([#1353](https://github.com/runkids/skillshare/issues/1353)) ([bb27ffd](https://github.com/runkids/skillshare/commit/bb27ffd85d53e42acaf3788df4466fededdabfbd)), refs [#1351](https://github.com/runkids/skillshare/issues/1351)
+* **textdiff:** stop marking non-secret duplicate lines in Scrubbed ([#1358](https://github.com/runkids/skillshare/issues/1358)) ([8ad1185](https://github.com/runkids/skillshare/commit/8ad1185d2950445928870c47a599c417d6d266d2))
+* **theme:** stop waiting 5 seconds for a terminal that never answers ([#1322](https://github.com/runkids/skillshare/issues/1322)) ([2d6ec4d](https://github.com/runkids/skillshare/commit/2d6ec4d6839fdc7d2f5659e1bd0adcdece93a319)), refs [#1321](https://github.com/runkids/skillshare/issues/1321)
+* **update:** accept a tracked repo that already holds upstream's files ([#1361](https://github.com/runkids/skillshare/issues/1361)) ([4cdcb3e](https://github.com/runkids/skillshare/commit/4cdcb3e2f6bc7ca2b2a6292987c1d2ad26256643)), refs [#1350](https://github.com/runkids/skillshare/issues/1350)
+* **update:** say that --merge does not apply to tracked repos ([#1355](https://github.com/runkids/skillshare/issues/1355)) ([108e114](https://github.com/runkids/skillshare/commit/108e11420915be9487ee349928f66b5592cd217e)), refs [#1350](https://github.com/runkids/skillshare/issues/1350)
+* **validate:** mark AgentFile invalid on non-ENOENT os.Stat errors ([#1349](https://github.com/runkids/skillshare/issues/1349)) ([d4eae53](https://github.com/runkids/skillshare/commit/d4eae53207f167259f3ff01b6c810da2962029dc))
+* **version:** keep fresh update cache when already on latest version ([#1359](https://github.com/runkids/skillshare/issues/1359)) ([4b4f2a7](https://github.com/runkids/skillshare/commit/4b4f2a71bfee98ff902785b3c7f6cfe58f77099e))
+
 ## [0.38.6] - 2026-12-12
 
 ### New Features
